@@ -1,0 +1,9 @@
+streamlit
+google-generativeai
+streamlit-ace
+numpy
+scikit-learn
+sentence-transformers
+plotly
+requests
+mysql-connector-python
